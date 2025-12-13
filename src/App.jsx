@@ -46,7 +46,7 @@ function Tabuleiro({ xIsNext, campos, onPlay, vencedor, deuVelha }) {  // recebe
   return (
     <>
       <header>
-        <div className="status">{status}</div>
+        <div className='status' >{status}</div>
       </header>
 
       <div className="quadro">
